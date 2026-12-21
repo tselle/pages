@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A directory of tselle’s live GitHub Pages projects, including all published Emberfall editions.">
-  <title>Project Pages · tselle</title>
+  <meta name="description" content="Browse the published browser-playable editions of Emberfall: The Emberwild Saga by version.">
+  <title>Emberfall Editions · tselle</title>
   <style>
     :root { color-scheme: dark; --bg: #171411; --card: #211c17; --ink: #f5eadb; --muted: #c8b49e; --accent: #ffc58a; --line: #574332; }
     * { box-sizing: border-box; }
@@ -16,9 +16,12 @@
     h1 { margin: .65rem 0 1rem; font-size: clamp(2.8rem, 8vw, 5.5rem); }
     h2 { margin: 0; font-size: 2rem; }
     p { color: var(--muted); }
-    header > p:last-child { margin-bottom: 0; }
+    .version-nav { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+    .version-nav a { padding: .3rem .8rem; border: 1px solid var(--line); border-radius: 2rem; color: var(--accent); text-decoration: none; }
+    .version-nav a:hover, .version-nav a:focus-visible { border-color: var(--accent); }
+    .version + .version { margin-top: 2.5rem; }
     .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; border-top: 1px solid var(--line); padding-block: 1.5rem 1rem; }
-    ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .8rem; }
+    .edition-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .8rem; }
     .card { display: flex; justify-content: space-between; align-items: center; gap: 1rem; height: 100%; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--card); color: var(--ink); font-weight: 600; text-decoration: none; }
     .card:hover, .card:focus-visible { background: #34261b; border-color: var(--accent); }
     .arrow, footer a { color: var(--accent); }
@@ -30,16 +33,22 @@
   <main>
     <header>
       <p class="label">tselle / GitHub Pages</p>
-      <h1>Project Pages</h1>
-      <p>Pick a published edition of <em>Emberfall: The Emberwild Saga</em>, a party-based fantasy RPG you can play in your browser.</p>
+      <h1>Emberfall</h1>
+      <p>Play <em>Emberfall: The Emberwild Saga</em>, a party-based fantasy RPG, in your browser. Pick a version and choose an edition to launch.</p>
+      <nav class="version-nav" aria-label="Emberfall versions">
+        <a href="#v1">V1</a>
+        <a href="#v2">V2</a>
+        <a href="#v3">V3</a>
+      </nav>
     </header>
-    <section aria-labelledby="emberfall">
+    <section class="version" aria-labelledby="v1">
       <div class="section-heading">
-        <h2 id="emberfall">Emberfall editions</h2>
-        <p class="label">15 live sites</p>
+        <h2 id="v1">Version 1</h2>
+        <p class="label">17 editions</p>
       </div>
-      <ul>
+      <ul class="edition-grid">
         <li><a class="card" href="https://tselle.github.io/emberfall/">Emberfall <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-27b-no-thinking/">27B No Thinking <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-astra/">Astra <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-astra-codex/">Astra Codex <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-haiku/">Haiku <span class="arrow" aria-hidden="true">↗</span></a></li>
@@ -49,11 +58,41 @@
         <li><a class="card" href="https://tselle.github.io/emberfall-opus-xhigh/">Opus XHigh <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-q3_8_27b/">Q3.8 27B <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-QFN-nvfp4/">QFN NVFP4 <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-qwen4-35b/">Qwen4 35B <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-sol/">Sol <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-sol-codex/">Sol Codex <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-sol-codex-max/">Sol Codex Max <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-sonnet/">Sonnet <span class="arrow" aria-hidden="true">↗</span></a></li>
         <li><a class="card" href="https://tselle.github.io/emberfall-terra/">Terra <span class="arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+    <section class="version" aria-labelledby="v2">
+      <div class="section-heading">
+        <h2 id="v2">Version 2</h2>
+        <p class="label">9 editions</p>
+      </div>
+      <ul class="edition-grid">
+        <li><a class="card" href="https://tselle.github.io/emberfall-astra-63/">Astra 63 <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-codex-sol-max/">Codex Sol Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-codex-terra-max/">Codex Terra Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-devin-swe-2/">Devin SWE 2 <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-haiku-max/">Haiku Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-inkling-mini/">Inkling Mini <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-luna-max/">Luna Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-qfn-helix/">QFN Helix <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/emberfall-v2-terra-max/">Terra Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+    <section class="version" aria-labelledby="v3">
+      <div class="section-heading">
+        <h2 id="v3">Version 3</h2>
+        <p class="label">4 editions</p>
+      </div>
+      <ul class="edition-grid">
+        <li><a class="card" href="https://tselle.github.io/ef3-astra6-3-high/">Astra 6.3 High <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/ef3-astra6-3-max/">Astra 6.3 Max <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/ef3-opus5-5/">Opus 5.5 <span class="arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="card" href="https://tselle.github.io/ef3-sol-6-2-high/">Sol 6.2 High <span class="arrow" aria-hidden="true">↗</span></a></li>
       </ul>
     </section>
   </main>
